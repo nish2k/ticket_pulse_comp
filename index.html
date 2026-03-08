@@ -3,25 +3,118 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TicketPulse Complimentary</title>
+  <title>Ticket Pulse | Complimentary Ticket Redeemed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --bg-deep: #071224;
+      --bg-soft: #11294b;
+      --brand-blue: #00a2ff;
+      --brand-cyan: #4de4ff;
+      --card-bg: rgba(6, 17, 35, 0.88);
+      --text-main: #f4f8ff;
+      --text-muted: #b9c7e0;
+      --success: #52efbc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      font-family: "Manrope", sans-serif;
       display: flex;
       justify-content: center;
       align-items: center;
-      height: 100vh;
-      background: #f8f9fa;
-      color: #111;
+      padding: 24px;
+      background:
+        radial-gradient(1200px 500px at -10% -20%, #1e3f73 0%, transparent 60%),
+        radial-gradient(900px 500px at 110% 120%, #00588c 0%, transparent 62%),
+        linear-gradient(150deg, var(--bg-deep), var(--bg-soft));
+      color: var(--text-main);
     }
-    h1 {
-      font-size: 2rem;
+
+    .redeem-card {
+      width: min(680px, 100%);
+      border: 1px solid rgba(110, 193, 255, 0.32);
+      border-radius: 24px;
+      padding: 32px 28px;
+      background: var(--card-bg);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 20px 50px rgba(2, 8, 20, 0.48);
       text-align: center;
+    }
+
+    .logo {
+      width: min(260px, 78%);
+      height: auto;
+      margin-bottom: 24px;
+    }
+
+    .status-pill {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(82, 239, 188, 0.5);
+      background: rgba(82, 239, 188, 0.12);
+      color: var(--success);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.7rem, 2.8vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0;
+      color: var(--text-muted);
+      line-height: 1.65;
+      font-size: clamp(0.95rem, 1.8vw, 1.06rem);
+    }
+
+    .message {
+      margin-top: 14px;
+      margin-bottom: 18px;
+    }
+
+    .event-note {
+      border-top: 1px solid rgba(134, 186, 255, 0.2);
+      margin-top: 20px;
+      padding-top: 18px;
+      font-weight: 700;
+      color: #d7e4fa;
+      letter-spacing: 0.01em;
+    }
+
+    @media (max-width: 560px) {
+      .redeem-card {
+        padding: 24px 20px;
+        border-radius: 18px;
+      }
     }
   </style>
 </head>
 <body>
-  <h1>TicketPulse Complimentary</h1>
+  <main class="redeem-card" role="main" aria-live="polite">
+    <img class="logo" src="tp-full-logo (1).png" alt="Ticket Pulse logo">
+    <div class="status-pill">Complimentary Ticket Redeemed</div>
+    <h1>Your complimentary ticket has been successfully redeemed.</h1>
+    <p class="message">
+      You are all set. Your Ticket Pulse pass is confirmed and ready for entry.
+      Please keep this confirmation available at check-in.
+    </p>
+    <p class="event-note">Ticket Pulse Complimentary Access</p>
+  </main>
 </body>
 </html>
